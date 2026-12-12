@@ -1,0 +1,10 @@
+flights,n,model,RMSE,MAE,score
+all,2736,Age only,11.17,9.08,6.41
+all,2736,Random forest,10.17,8.04,5.83
+all,2736,XGBoost,9.88,7.61,5.65
+healthy,871,Age only,10.88,8.91,6.26
+healthy,871,Random forest,11.84,9.59,6.89
+healthy,871,XGBoost,11.13,8.95,6.45
+degrading,1865,Age only,11.31,9.16,6.48
+degrading,1865,Random forest,9.29,7.31,5.28
+degrading,1865,XGBoost,9.24,6.99,5.25

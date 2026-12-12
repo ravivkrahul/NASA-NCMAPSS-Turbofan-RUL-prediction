@@ -1,0 +1,7 @@
+# Virtual environment (only works on the computer it was made on)
+.venv/
+__pycache__/
+
+# Data is not in the repo: the full dataset (data/full/) and the model data built from it
+data/*
+!data/.gitkeep

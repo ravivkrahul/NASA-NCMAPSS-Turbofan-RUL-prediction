@@ -1,0 +1,4 @@
+inputs,rmse_mean,rmse_sd
+all 129 inputs,10.02,0.13
+no flight number,14.4,0.09
+flight number + class only,10.99,0.03
